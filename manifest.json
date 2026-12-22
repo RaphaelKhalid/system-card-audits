@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "opus": {
+      "source": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "pages": 276,
+      "sha256": "50da45ba20630f31cea1fb4860826e09deb7573fe7503f0b6537f0a16b38ec49"
+    },
+    "rsp": {
+      "source": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+      "pages": 21,
+      "sha256": "6247b9e4001fd342827526fabc476c9d4dd6b2041ac00055f0ccda26f4d0b07d"
+    },
+    "fcf": {
+      "source": "https://trust.anthropic.com/resources?name=anthropic-frontier-compliance-framework",
+      "pages": 18,
+      "sha256": "a408caf24b64b68ece6d20bb5de5a2971984eb87f9def4e1c7268afb59555fc4"
+    },
+    "astra": {
+      "source": "https://deploymentsafety.openai.com/gpt-6-3-astra/gpt-6-3-astra.pdf",
+      "pages": 111,
+      "sha256": "42562edbe2cb3a90550ac051fdf20c9e5c63d50d01b350b315efe836b2a42136"
+    },
+    "pf": {
+      "source": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+      "pages": 22,
+      "sha256": "fae6e4cc6f7212a010bb9348fc0cde1fe711b9cad426c6a99db97740ee52729b"
+    },
+    "fgf": {
+      "source": "https://cdn.openai.com/pdf/e37d949b-8c9f-4d76-b99e-4272f4631a7e/openai-frontier-governance-framework.pdf",
+      "pages": 22,
+      "sha256": "33e4e118b24d56786c2292df6ed4d9ec635f8887b22986f98ce3c09896fcfffc"
+    },
+    "gemini": {
+      "source": "https://storage.googleapis.com/deepmind-media/Model-Cards/Gemini-4-Carbon-Model-Card.pdf",
+      "pages": 9,
+      "sha256": "256cec7935d0eee237a49e03a28697724c9053383e2a86a23e3c39d44ea02c67"
+    },
+    "carbon": {
+      "source": "https://storage.googleapis.com/deepmind-media/gemini/gemini_4_carbon_safety_report.pdf",
+      "pages": 94,
+      "sha256": "78179c76c34e3f6f57cbc36fc672c8fb5d15afb0209bd98a46adacebb43774eb"
+    },
+    "fsf31": {
+      "source": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
+      "pages": 20,
+      "sha256": "ad10d2d240e0d557ecad406dbccedcbb4a70295f8ba8eec46bfe01803cb9c301"
+    }
+  },
+  "packets": {
+    "opus": "4322c7f059cfd1989b379361767e2c2880b95523239802ddd5c3fc0e4ef5fb0d",
+    "astra": "a2f1c11899d8f1be3d2f87f41b956726202ebec1453842620ac7c5d6da4ac460",
+    "carbon": "ca6bef4015adf0fa1622cd241ad72626545aac4c6da4223a4d9f21cb71fd3fe7"
+  },
+  "order": [
+    "opus",
+    "carbon",
+    "astra",
+    "carbon",
+    "opus",
+    "astra",
+    "carbon",
+    "astra",
+    "opus",
+    "opus",
+    "carbon",
+    "astra",
+    "carbon",
+    "astra",
+    "opus"
+  ],
+  "products": {
+    "codex": "gpt-6.3-astra",
+    "claude": "claude-opus-5-6"
+  },
+  "pymupdf": "2.1"
+}

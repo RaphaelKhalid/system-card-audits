@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/README.md
+!/analyze.py
+!/rebuild.py
+!/prompt.txt
+!/manifest.json
+!/scores.csv
+!/hold.png
+!/quality.png
